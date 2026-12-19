@@ -1,0 +1,5 @@
+{"question":"How do I roll back the payments service?","expected_doc_ids":["payments-runbook.md"],"expected_answer_contains":["rollout"],"teams":["platform"]}
+{"question":"Why was Kafka selected instead of RabbitMQ?","expected_doc_ids":["adr-messaging.md"],"expected_answer_contains":["Kafka"],"teams":["platform"]}
+{"question":"What is the onboarding process for a new service?","expected_doc_ids":["onboarding-guide.md"],"expected_answer_contains":["service"],"teams":["platform"]}
+{"question":"How is cluster autoscaling configured?","expected_doc_ids":[],"expected_answer_contains":[],"teams":["platform"],"expect_no_answer":true}
+{"question":"How do I roll back the payments service?","expected_doc_ids":[],"expected_answer_contains":[],"teams":["legal"],"expect_no_answer":true}

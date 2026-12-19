@@ -10,3 +10,7 @@ dist/
 *.egg-info/
 eval/reports/
 checkpoints.db
+.coverage
+coverage.xml
+htmlcov/
+build/
